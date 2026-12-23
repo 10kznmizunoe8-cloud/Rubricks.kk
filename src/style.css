@@ -37,6 +37,7 @@ h2 .dot{width:8px;height:8px;background:var(--orange);display:inline-block}
 p{margin-bottom:1.4em}
 .mission-big{font-size:clamp(28px,5vw,52px);line-height:1.7;font-weight:600}
 .orange{color:var(--orange)}
+.dash{display:inline-block;width:2.4em;border-top:.045em solid currentColor;vertical-align:middle;margin-left:.18em;transform:translateY(-.08em)}
 .news-list a{display:flex;gap:36px;padding:22px 4px;border-bottom:1px solid var(--line);transition:.25s}
 .news-list a:hover{padding-left:14px;color:var(--orange)}
 .news-list time{letter-spacing:.15em;color:var(--muted);white-space:nowrap}
