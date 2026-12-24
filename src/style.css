@@ -63,7 +63,7 @@ th{width:30%;color:var(--muted);letter-spacing:.15em;white-space:nowrap}
 .legal h3{font-size:20px;margin:44px 0 14px}
 .legal ul{margin:0 0 24px 22px}
 footer{background:var(--navy);color:#eef1f8;margin-top:40px}
-footer .visual img{width:100%;max-height:340px;object-fit:cover}
+footer .visual img{width:100%;height:auto;display:block}
 footer .inner{max-width:1200px;margin:0 auto;padding:56px 6vw 44px;display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between}
 footer .logo img{height:34px;filter:brightness(0) invert(1)}
 footer nav{flex-wrap:wrap;gap:22px}
