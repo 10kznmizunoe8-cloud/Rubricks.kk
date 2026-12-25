@@ -71,5 +71,11 @@ footer .addr{color:#b9c2d8;font-size:14px;margin-top:18px;line-height:1.9}
 .copy{border-top:1px solid rgba(255,255,255,.18);text-align:center;padding:22px;font-size:13px;letter-spacing:.2em;color:#b9c2d8}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
 .reveal.in{opacity:1;transform:none}
+
+.member-link{display:inline-flex;align-items:baseline;gap:.35em;padding:.15em 0;color:inherit;text-decoration:none;border-bottom:1px dotted var(--orange);transition:color .25s ease,border-color .25s ease}
+.member-link .ext{font-size:.72em;color:var(--orange);transition:transform .25s ease}
+.member-link:hover,.member-link:focus-visible{color:var(--orange);border-bottom-style:solid}
+.member-link:hover .ext,.member-link:focus-visible .ext{transform:translate(2px,-2px)}
+.member-link:active{color:var(--orange)}
 @media(max-width:720px){nav{gap:16px;font-size:11px;letter-spacing:.14em}.logo img{height:22px}body{font-size:16px}section{padding:64px 0}th{width:36%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,.hero h1 .line,.hero .company{opacity:1;transform:none}}
