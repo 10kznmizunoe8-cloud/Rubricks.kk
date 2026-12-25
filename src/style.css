@@ -77,5 +77,6 @@ footer .addr{color:#b9c2d8;font-size:14px;margin-top:18px;line-height:1.9}
 .member-link:hover,.member-link:focus-visible{color:var(--orange);border-bottom-style:solid}
 .member-link:hover .ext,.member-link:focus-visible .ext{transform:translate(2px,-2px)}
 .member-link:active{color:var(--orange)}
+.member-link .more{font-size:.78em;color:var(--orange);letter-spacing:.08em;margin-left:.6em;white-space:nowrap}
 @media(max-width:720px){nav{gap:16px;font-size:11px;letter-spacing:.14em}.logo img{height:22px}body{font-size:16px}section{padding:64px 0}th{width:36%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,.hero h1 .line,.hero .company{opacity:1;transform:none}}
